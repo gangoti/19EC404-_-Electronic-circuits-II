@@ -13,19 +13,26 @@
 
 
 # Tabulation
-| Amplitude | Time Period | Practical Frequency | Theoretical Frequency |
-|------------|--------------|----------------------|------------------------|
-|            |              |                      |                        |
+
+
+<img width="1280" height="325" alt="image" src="https://github.com/user-attachments/assets/a555361d-8d85-46af-aa0f-08d79c8aff62" />
 
 # Graph
 
+<img width="1179" height="1280" alt="image" src="https://github.com/user-attachments/assets/9d0d613e-3387-4093-944a-b5ce554850e9" />
 
-# Sample images 
+
+
+# Sample images
+
+<img width="1278" height="1280" alt="image" src="https://github.com/user-attachments/assets/ca8bb808-60d2-4079-a095-6939bde73a96" />
+
+
 
 
 # Result
 
 Thus, the **COLPITTS OSCILLATOR** was designed for the given frequency.
 
-- **(i) Theoretical Frequency:**  
-- **(ii) Practical Frequency:**  
+- **(i) Theoretical Frequency: 3.2Mhz
+- **(ii) Practical Frequency:  3.51Mhz
