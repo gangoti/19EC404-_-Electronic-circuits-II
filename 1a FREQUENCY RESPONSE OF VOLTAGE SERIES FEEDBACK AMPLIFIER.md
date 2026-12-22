@@ -14,24 +14,36 @@
 
 ## Tabulation
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/483ec366-1689-4fac-8184-729b75a3f658" />
 
 ## Graph
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/59415a31-5700-4050-9f0e-faf6991a8580" />
 
 
 ## Sample images 
 
+<img width="985" height="1280" alt="image" src="https://github.com/user-attachments/assets/5fcc1266-6ab0-4e02-85fa-64bb178086a1" />
+
 
 ## **Result**
-Thus, the **voltage series feedback amplifier** is designed and constructed.  
-The following parameters are calculated:
+the current shunt feedback amplifier is designed and constructed and the following parameters are calculated.
 
-| S.No | Parameters | Without Feedback | With Feedback |
-|:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | = | = |
-| 2 | Upper cut-off frequency | = | = |
-| 3 | Bandwidth | \( BW = fh - fl = \) | \( BW = f'h - f'l = \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = \) | \( A'{v(mid)} = \) |
-| 5 | Gain at half power point |  |  |
+
+the current shunt feedback amplifier is designed and constructed and the following parameters are calculated.
+
+S.No	Parameters	Without Feedback	With Feedback
+
+1	Lower cut-off frequency	= 0.4khz	= 0.5khz
+
+2	Upper cut-off frequency	= 140khz	= 520khz
+
+3	Bandwidth	( BW = fh - fl = 139.6khz)	( BW = f'h - f'l = 519.5khz)
+
+4	Mid-band Gain	( A{v(mid)} = 7.36)	( A'{v(mid)} = 3.21)
+
+5	Gain at half power point	4.71	2.1
+
 ---
 **Conclusion:**  
 The frequency response of the voltage-series feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
