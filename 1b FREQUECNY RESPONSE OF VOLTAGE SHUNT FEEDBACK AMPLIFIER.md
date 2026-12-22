@@ -16,23 +16,32 @@
 
 # Tabulation
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/c47b8aec-aedc-44e0-8d37-de79169cc368" />
+
 
 # Graph
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/64e40131-6d9c-42e1-8bcd-cf857b7b2a13" />
 
 
 # Sample images 
 
+<img width="985" height="1280" alt="image" src="https://github.com/user-attachments/assets/96396801-8d96-440e-8521-55002542160a" />
+
+
 
 ### **Result**
 
-Thus the voltage shunt feedback amplifier is designed and constructed  and the following parameters are calculated.
-| S.No | Parameters | Without Feedback | With Feedback |
-|:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | = | = |
-| 2 | Upper cut-off frequency | = | = |
-| 3 | Bandwidth | \( BW = fh - fl = \) | \( BW = f'h - f'l = \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = \) | \( A'{v(mid)} = \) |
-| 5 | Gain at half power point |  |  |
+Thus the current shunt feedback amplifier is designed and constructed and the following parameters are calculated.
+
+S.No	Parameters	Without Feedback	With Feedback
+1	Lower cut-off frequency	= 0.4khz	= 0.5khz
+2	Upper cut-off frequency	= 140khz	= 520khz
+3	Bandwidth	( BW = fh - fl = 139.6khz)	( BW = f'h - f'l = 519.5khz)
+4	Mid-band Gain	( A{v(mid)} = 7.36)	( A'{v(mid)} = 3.21)
+5	Gain at half power point	4.71	2.1
+
+
 
 ---
 
