@@ -15,16 +15,17 @@
 
 
 # Tabulation
-| Amplitude | Time Period | Practical Frequency | Theoretical Frequency |
-|------------|--------------|----------------------|------------------------|
-|            |              |                      |                        |
+<img width="1280" height="473" alt="image" src="https://github.com/user-attachments/assets/1edc50c1-f60d-4adc-810b-8e028d04940f" />
 
-
+                                       
 
 # Graph
 
+<img width="1280" height="1211" alt="image" src="https://github.com/user-attachments/assets/c96eff94-a1bc-402a-911e-fa291604a4eb" />
+
 
 # Sample images 
+<img width="1135" height="1280" alt="image" src="https://github.com/user-attachments/assets/35f4dfbc-ba37-4679-892d-55df1c949540" />
 
 
 
@@ -32,6 +33,6 @@
 
 Thus, the **WEIN BRIDGE OSCILLATOR** was designed for the given frequency.
 
-- **(i) Theoretical Frequency:**  
-- **(ii) Practical Frequency:**  
+- **(i) Theoretical Frequency: 1.5khz
+- **(ii) Practical Frequency: 900hz
 
