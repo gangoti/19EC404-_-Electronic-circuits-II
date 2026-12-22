@@ -21,13 +21,15 @@
 <img width="437" height="331" alt="image" src="https://github.com/user-attachments/assets/ac12584c-7c60-4baa-a8e2-a0d1bd24150e" />
 
 # Tabulation
+<img width="1280" height="609" alt="image" src="https://github.com/user-attachments/assets/329dc9bc-e900-4b43-ae0d-31f85bff5066" />
+
 
 
 # Graph
+<img width="1092" height="1280" alt="image" src="https://github.com/user-attachments/assets/7a153055-fb7c-4361-8f35-a982f335eba5" />
 
-
-# Sample images 
-
+<img width="987" height="1280" alt="image" src="https://github.com/user-attachments/assets/7b86201f-9c0f-409b-a302-deb42540ffec" />
 
 # Result
+<img width="1280" height="727" alt="image" src="https://github.com/user-attachments/assets/7a0b443a-c17e-4705-b9c9-ff9d455b0033" />
 
