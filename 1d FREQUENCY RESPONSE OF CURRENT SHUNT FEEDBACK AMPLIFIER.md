@@ -14,24 +14,33 @@
 <img width="787" height="613" alt="image" src="https://github.com/user-attachments/assets/ce6df7b4-b76c-4d4a-b54d-f49f67a6edc8" />
 
 # Tabulation
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/27b9fd44-9a22-45ee-a636-7c16103a5547" />
+
+
 
 
 # Graph
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0befcfa6-5713-4352-aa1d-f6c9441809ca" />
+
+
 
 
 # Sample images 
 
+<img width="985" height="1280" alt="image" src="https://github.com/user-attachments/assets/03595eb7-3c42-4620-be28-4f6909e0f985" />
+
+
 
 ### **Result**
+Thus the current shunt feedback amplifier is designed and constructed and the following parameters are calculated.
 
-Thus the current shunt feedback amplifier is designed and constructed  and the following parameters are calculated.
-| S.No | Parameters | Without Feedback | With Feedback |
-|:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | = | = |
-| 2 | Upper cut-off frequency | = | = |
-| 3 | Bandwidth | \( BW = fh - fl = \) | \( BW = f'h - f'l = \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = \) | \( A'{v(mid)} = \) |
-| 5 | Gain at half power point |  |  |
+S.No	Parameters	Without Feedback	With Feedback
+1	Lower cut-off frequency	= 0.4khz	= 0.5khz
+2	Upper cut-off frequency	= 140khz	= 520khz
+3	Bandwidth	( BW = fh - fl = 139.6khz)	( BW = f'h - f'l = 519.5khz)
+4	Mid-band Gain	( A{v(mid)} = 7.36)	( A'{v(mid)} = 3.21)
+5	Gain at half power point	4.71	2.1
+
 
 ---
 
