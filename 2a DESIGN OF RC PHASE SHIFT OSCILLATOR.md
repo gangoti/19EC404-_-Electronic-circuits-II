@@ -13,15 +13,18 @@
 
 
 # Tabulation
-| Amplitude | Time Period | Practical Frequency | Theoretical Frequency |
-|------------|--------------|----------------------|------------------------|
-|            |              |                      |                        |
+
+
+<img width="1280" height="786" alt="image" src="https://github.com/user-attachments/assets/1f0f29c3-7dcf-48eb-83cd-88d672f19667" />
 
 # Graph
+<img width="967" height="1180" alt="image" src="https://github.com/user-attachments/assets/2cef1738-8d6e-41b6-a328-19b9df4626e9" />
 
 
 
 # Sample images 
+
+<img width="1280" height="1196" alt="image" src="https://github.com/user-attachments/assets/75a918c5-ffe8-4dd5-9720-4c533aca8257" />
 
 
 
