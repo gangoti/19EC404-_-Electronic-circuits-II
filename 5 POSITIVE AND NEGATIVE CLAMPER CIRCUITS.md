@@ -14,11 +14,14 @@
 
 # Tabulation
 
+<img width="1139" height="1055" alt="image" src="https://github.com/user-attachments/assets/43e7c36f-bd5f-41f7-8966-12d1bfea6e53" />
+
 
 # Graph
 
+<img width="1219" height="1280" alt="image" src="https://github.com/user-attachments/assets/772de0ac-a264-40a2-8956-aa5f77a9d51a" />
 
-# Sample images 
 
 
-# Result
+<img width="1280" height="513" alt="image" src="https://github.com/user-attachments/assets/77f12569-d1ea-47ee-b22b-112283450370" />
+
