@@ -14,19 +14,24 @@
 
 
 # Tabulation
-| Amplitude | Time Period | Practical Frequency | Theoretical Frequency |
-|------------|--------------|----------------------|------------------------|
-|            |              |                      |                        |
+
+<img width="1280" height="364" alt="image" src="https://github.com/user-attachments/assets/7d4b0505-9f84-4e03-8bc0-d4bb02f79454" />
+
 
 # Graph
 
+<img width="1280" height="1211" alt="image" src="https://github.com/user-attachments/assets/1d81f582-2a92-4b78-9b37-4ef87a652211" />
+
 
 # Sample images 
+
+<img width="1147" height="1280" alt="image" src="https://github.com/user-attachments/assets/6be69cdf-3f98-44f7-a6b8-b2ded03e859d" />
+
 
 
 # Result
 
 Thus, the **HARTLEY OSCILLATOR** was designed for the given frequency.
 
-- **(i) Theoretical Frequency:**  
-- **(ii) Practical Frequency:**  
+- **(i) Theoretical Frequency:  3.75khz
+- **(ii) Practical Frequency: 3.62khz
